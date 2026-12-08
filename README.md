@@ -21,6 +21,7 @@ If the same file shows up twice, it is used once, with a warning.
 Example: 
 **perl MultiPhyloTreesMerger.pl three_trees RAxML_ng.tre Min_Evo.tre Mr_Bayes.tre**
 ​
+
 Trees used (the numbers in every label follow this order, separated by '/'):​
    1. primary  RAxML_ng.tre​
    2. tree2    Min_Evo.tre​
