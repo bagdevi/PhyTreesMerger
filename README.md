@@ -19,6 +19,7 @@ Four optional settings:
 If the same file shows up twice, it is used once, with a warning.
 
 Example: 
+
 **perl MultiPhyloTreesMerger.pl three_trees RAxML_ng.tre Min_Evo.tre Mr_Bayes.tre**
 ​
 
