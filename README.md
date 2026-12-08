@@ -29,12 +29,14 @@ Trees used (the numbers in every label follow this order, separated by '/'):​
    3. tree3    Mr_Bayes.tre​
       
 Primary tree: 12 internal branches labelled.
-​
+
   found in tree2  (Min_Evo.tre): 12 of 12
-  ​
+  
   found in tree3  (Mr_Bayes.tre): 8 of 12
-  ​
-Written: three_trees.merged.tree  three_trees.merged.nex  three_trees.merged.tsv​
+  
+  
+  ​Written: three_trees.merged.tree  three_trees.merged.nex  three_trees.merged.tsv
+  
 Folder:  /home/XXX/XXX/XXX​
 
 ![Example output phylogenetic Tree](https://github.com/bagdevi/PhyTreesMerger/blob/b2faf524006bbb7e74729ccb97cc5d5b63d52bb3/MultiPhyloTreeMerged.png)
