@@ -28,9 +28,12 @@ Trees used (the numbers in every label follow this order, separated by '/'):​
    2. tree2    Min_Evo.tre​
    3. tree3    Mr_Bayes.tre​
       
-Primary tree: 12 internal branches labelled.​
-  found in tree2  (Min_Evo.tre): 12 of 12​
-  found in tree3  (Mr_Bayes.tre): 8 of 12​
+Primary tree: 12 internal branches labelled.
+​
+  found in tree2  (Min_Evo.tre): 12 of 12
+  ​
+  found in tree3  (Mr_Bayes.tre): 8 of 12
+  ​
 Written: three_trees.merged.tree  three_trees.merged.nex  three_trees.merged.tsv​
 Folder:  /home/XXX/XXX/XXX​
 
